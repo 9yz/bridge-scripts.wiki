@@ -14,16 +14,16 @@ Substitutions will be detected and replaced in these properties, in this order:
 
 
 # Creation Time Retrieval
-Substitutionsfor accessing the time and date the file was created.
+Substitutions for accessing the time and date the file was created.
 
 ## tDate
 The file's creation date in `YYYY-MM-DD` format.
 
 ## tDatePretty, tDateP
-The file's creation date in the format `Monthname, day, year. Ex. November 1st, 1999`.
+The file's creation date in the format `Monthname, day, year`. Ex. `November 1st, 1999`.
 
 ## tDatePrettyShort, tDatePS
-The file's creation date in the format `Monthabbr, day, year. Ex. Nov. 1st, 1999`.
+The file's creation date in the format `Monthabbr, day, year`. Ex. `Nov. 1st, 1999`.
 
 ## tDay
 The numerical day of the month the file was created.
