@@ -1,9 +1,20 @@
-These substitutions are built into the program. Notes:
-- These cannot be overwritten by user-created substitutions.
-- These are all case-insensitive.
+These substitutions are built into the program. To use them, wrap the substitution target in double brackets in one of the supported fields, then run the script through the right-click (context) or Tools menu. For example, typing `[[tTime]]` in the description of a file will replace it with the time the file was created (ex. `14:22`). Likewise, `[[tFileName]]` will be replaced with the name of the file it is typed in (such as `IMG_1234.jpg`).
+
+### Supported Properties
+Substitutions will be detected and replaced in these properties, in this order:
+- City, State, Country, Sublocation
+- Title
+- Headline
+- Alt Text, Extended Description
+- Description
+
+### Notes:
+- Built-in substitutions cannot be overwritten by user-created substitutions.
+- Built-in substitutions are all case-insensitive.
 
 
 # Creation Time Retrieval
+Substitutionsfor accessing the time and date the file was created.
 
 ## tDate
 The file's creation date in `YYYY-MM-DD` format.
@@ -67,7 +78,11 @@ The date and 24-hour time the file was created. Ex. `2024-11-23 14:21`.
 ## tISO
 The date, time, and timezone the file was created in ISO 8601 format. Ex. `2024-10-05T11:06:49.12-07:00`
 
+
+
 # Metadata Retrieval
+Substitutions for accessing other properties of the file.
+
 ## mFileName, mName
 The system name for the file this value is a property of. Includes the file extension. Ex. `IMG_1234.jpg`.
 
