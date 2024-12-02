@@ -14,7 +14,7 @@ Substitutions will be detected and replaced in these properties, in this order:
 
 
 # Creation Time Retrieval
-Substitutions for accessing the time and date the file was created. Takes the date from the EXIF DateTimeOriginal field (this is different from the Date Created field in the metadata panel so that the date can be easily updated through Bridge's edit capture time feature).
+Substitutions for accessing the time and date the file was created. Takes the date from the EXIF `DateTimeOriginal` field (this is different from the Date Created field in the metadata panel so that the date can be easily updated through Bridge's edit capture time feature).
 
 ## tDate
 The file's creation date in `YYYY-MM-DD` format.
