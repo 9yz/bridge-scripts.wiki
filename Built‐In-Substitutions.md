@@ -1,4 +1,4 @@
-These substitutions are built into the program. To use them, wrap the substitution target in double brackets in one of the supported fields, then run the script through the right-click (context) or Tools menu. For example, typing `[[tTime]]` in the description of a file will replace it with the time the file was created (ex. `14:22`). Likewise, `[[tFileName]]` will be replaced with the name of the file it is typed in (such as `IMG_1234.jpg`).
+These substitutions are built into the program. To use them, wrap the substitution target in double brackets in one of the supported fields, then run the script through the right-click (context) or Tools menu. For example, typing `[[tTime]]` in the description of a file will replace it with the time the file was created (ex. `14:22`). Likewise, `[[mFileName]]` will be replaced with the name of the file it is typed in (such as `IMG_1234.jpg`).
 
 ### Notes:
 - Built-in substitutions cannot be overwritten by user-created substitutions.
