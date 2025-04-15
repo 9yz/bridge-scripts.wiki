@@ -1,9 +1,10 @@
 These substitutions are built into the program. To use them, wrap the substitution target in double brackets in one of the supported fields, then run the script through the right-click (context) or Tools menu. For example, typing `[[tTime]]` in the description of a file will replace it with the time the file was created (ex. `14:22`). Likewise, `[[mFileName]]` will be replaced with the name of the file it is typed in (such as `IMG_1234.jpg`).
 
+In addition to these substitutions, Text Substitutions also provides a variety of [Functional Substitutions](https://github.com/9yz/bridge-scripts/wiki/Functional-Substitutions) that calculate values and perform complex behavior.
+
 ### Notes:
 - Built-in substitutions cannot be overwritten by user-created substitutions.
 - Built-in substitutions are all case-insensitive.
-
 
 # Creation Time Retrieval
 Substitutions for accessing the time and date the file was created. Can either grab the date from the EXIF or IPTC date created setting, based on the "Get Creation Date From" preference.
@@ -88,6 +89,9 @@ Substitutions for accessing other properties of the file.
 ## mFileName, mName, mFile
 The system name for the file this value is a property of. Includes the file extension. Ex. `IMG_1234.jpg`.
 
+## mExtension, mFiletype
+The file's extension, without a leading period. Ex. `jpg`.
+
 ## mFineNameShort, mFileShort, mNameShort, mFileS, mNameS
 The system name for the file this value is a property of. Does not include the file extension. Ex. `IMG_1234`.
 
@@ -112,7 +116,7 @@ The values in the Country, State/Province, and City IPTC properties. Ex. `United
 ## mCity
 The value in the IPTC City property.
 
-## mState, mProvince
+## mState, mProvince, mRegion
 The value in the IPTC State/Province property.
 
 ## mCountry
@@ -126,6 +130,53 @@ Stars representing the rating of the file. Ex. `***` for 3 stars.
 
 ## mLabel
 The name of the label applied to the file.
+
+## mSource
+The value in the Source property.
+
+## mCaptionWriter, mDescriptionWriter
+The value in the Description Writer property.
+
+## mCopyrightNotice, mCopyright
+The value in the Copyright Notice property.
+
+## mRightsUsageTerms, mUsageTerms
+The value in the Rights Usage Terms property.
+
+## mJobIdentifier, mJobIdent, mJob
+The value in the Job Identifier property.
+
+## mCreator
+The value in the Creator property.
+
+## mCreatorJob
+The value in the Creator: Job Title property.
+
+## mCreatorAddress
+The value in the Creator: Address property.
+
+## mCreatorCity
+The value in the Creator: City property.
+
+## mCreatorState, mCreatorProvince, mCreatorRegion
+The value in the Creator: State/Province property.
+
+## mCreatorCountry
+The value in the Creator: Country property.
+
+## mCreatorZip, mCreatorPostal
+The value in the Creator: Postal Code property.
+
+## mCreatorPhone
+The value in the Creator: Phone property.
+
+## mCreatorEmail
+The value in the Creator: Email property.
+
+## mCreatorWebsite
+The value in the Creator: Website property.
+
+
 
 
 # Camera Information Retrieval
@@ -163,3 +214,8 @@ The 35mm-equivalent focal length of the lens. Format varies (or may not exist) b
 
 ## cExposureComp, cExpComp, cComp
 The exposure compensation used when taking the photo. Ex. `-2.00`
+
+# Special-Purpose
+
+## `""` (empty string)
+If an empty string (string of 0 length) is processed, an empty string will be returned. Ex. `[[]]` will return `​`.
