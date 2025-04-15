@@ -1,5 +1,9 @@
 These substitutions are built into the program. To use them, wrap the substitution target in double brackets in one of the supported fields, then run the script through the right-click (context) or Tools menu. Different from [built-in substitutions](https://github.com/9yz/bridge-scripts/wiki/Built%E2%80%90In-Substitutions), these substitutions take arguments and calculate a return value based on them.
 
+### Notes:
+- Built-in substitutions cannot be overwritten by user-created substitutions.
+- Built-in substitutions are all case-insensitive.
+
 # Math
 
 ## fAdd, f+
