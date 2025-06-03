@@ -92,7 +92,7 @@ The system name for the file this value is a property of. Includes the file exte
 ## mExtension, mFiletype
 The file's extension, without a leading period. Ex. `jpg`.
 
-## mFineNameShort, mFileShort, mNameShort, mFileS, mNameS
+## mFileNameShort, mFileShort, mNameShort, mFileS, mNameS
 The system name for the file this value is a property of. Does not include the file extension. Ex. `IMG_1234`.
 
 ## mFolderName, mFolder
