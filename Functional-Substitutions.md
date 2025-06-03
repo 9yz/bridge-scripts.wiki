@@ -1,4 +1,6 @@
-These substitutions are built into the program. To use them, wrap the substitution target in double brackets in one of the supported fields, then run the script through the right-click (context) or Tools menu. Different from [built-in substitutions](https://github.com/9yz/bridge-scripts/wiki/Built%E2%80%90In-Substitutions), these substitutions take arguments and calculate a return value based on them.
+These substitutions are built into the program. To use them, wrap the substitution target in double brackets in one of the supported fields, then run the script through the right-click (context) or Tools menu. Different from [built-in substitutions](https://github.com/9yz/bridge-scripts/wiki/Built%E2%80%90In-Substitutions), these substitutions take arguments and calculate a return value based on them. Arguments are separated with semicolons.
+
+**Example:** `[[fAdd;5;3]]` would evaluate to `8`.
 
 ### Notes:
 - Built-in substitutions cannot be overwritten by user-created substitutions.
@@ -7,22 +9,22 @@ These substitutions are built into the program. To use them, wrap the substituti
 # Math
 
 ## fAdd, f+
-`fAdd;val1;val2;...;valN`
+`fAdd;val1;val2[;...;valN]`
 
 Adds together the arguments. Non-numbers are treated as `0`.
 
 ## fSub, f-
-`fSub;val1;val2;...;valN`
+`fSub;val1;val2[;...;valN]`
 
 Subtracts the arguments from each other. Non-numbers are treated as `0`.
 
 ## fMul, f*
-`fMul;val1;val2;...;valN`
+`fMul;val1;val2[;...;valN]`
 
 Multiplies the arguments together. Non-numbers are treated as `1`.
 
 ## fDiv, f/
-`fDiv;val1;val2;...;valN`
+`fDiv;val1;val2[;...;valN]`
 
 Divides the arguments by each other. Returns `0` if any argument is `0`. Non-numbers are treated as `1`.
 
@@ -66,44 +68,44 @@ Returns the characters between the `int1` and `int2` indices of `string`.
 # Logical Operations
 
 ## fEquals, fEq, f=
-`fEquals;val1;val2;...;valN`
+`fEquals;val1;val2[;...;valN]`
 
 Returns `1` if all arguments are equal, `0` otherwise.
 
 ## fNotEquals, fNeq, f!=
-`fEquals;val1;val2;...;valN`
+`fEquals;val1;val2[;...;valN]`
 
 Returns `1` if any arguments are different, `0` otherwise.
 
 ## fGreaterThan, fGt, f>
-`fGreaterThan;val1;val2;...;valN`
+`fGreaterThan;val1;val2[;...;valN]`
 
-Returns `1` if all arguments `n` are greater than `n-1`.
+Returns `1` if all arguments `valN` are greater than `val(N-1)`.
 
 ## fLessThan, fLt, f<
-`fLessThan;val1;val2;...;valN`
+`fLessThan;val1;val2[;...;valN]`
 
-Returns `1` if all arguments `n` are greater than `n+1`.
+Returns `1` if all arguments `valN` are greater than `val(N+1)`.
 
 ## fGreaterEqual, fGeq, f>=, f=>
-`fGreaterEqual;val1;val2;...;valN`
+`fGreaterEqual;val1;val2[;...;valN]`
 
-Returns `1` if all arguments `n` are greater than or equal to `n-1`.
+Returns `1` if all arguments `valN` are greater than or equal to `val(N-1)`.
 
 ## fLessEqual, fLeq, f<=, f=<
-`fLessEqual;val1;val2;...;valN`
+`fLessEqual;val1;val2[;...;valN]`
 
-Returns `1` if all arguments `n` are greater than or equal to `n+1`.
+Returns `1` if all arguments `valN` are greater than or equal to `val(N+1)`.
 
 # Boolean Logic
 
 ## fOr, f||
-`fOr;val1;val2;...;valN`
+`fOr;val1;val2[;...;valN]`
 
 Returns `1` if any argument evaluates to `true`. `0` otherwise. `0` and `""` (the empty string) evaluate to `false`. All other values are `true`.
 
 ## fAnd, f&&
-`fAnd;val1;val2;...;valN`
+`fAnd;val1;val2[;...;valN]`
 
 Returns `1` if all arguments evaluate to `true`. `0` otherwise. `0` and `""` (the empty string) evaluate to `false`. All other values are `true`.
 
@@ -126,7 +128,7 @@ Returns `1` if `string` is a valid substitution, `0` otherwise.
 
 
 ## fSafeExecute, fSafe
-`fSafeExecute;val1;val2;...;valN`
+`fSafeExecute;val1;val2[;...;valN]`
 
 Checks each value to see if it is a valid substitution. If a value is a valid substitution, it is returned without being processed. If no values are valid substitutions, `""` (empty string) is returned.
 
