@@ -21,7 +21,7 @@ The file's creation date in the format `Monthabbr, day, year`. Ex. `Nov. 1st, 19
 ## tDay
 The numerical day of the month the file was created.
 
-## tDayPretty, tDayP
+## tDayPretty, tDayP, tDayOfWeek, tDOW
 The day of the week the file was created. 
 
 **Due to ExtendScript limitations, this will print what day it was at the time the file was created *in the timezone your computer is set to*.**
@@ -103,6 +103,9 @@ The value in the IPTC Title property.
 
 ## mHeadline
 The value in the IPTC Headline property.
+
+## mDescription, mDesc
+The value in the Dublin Core Description property.
 
 ## mCreditLine, mCredit
 The value in the IPTC Credit Line property.
