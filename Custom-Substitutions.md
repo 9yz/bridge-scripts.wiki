@@ -1,4 +1,4 @@
-TextSubstitutions allows users to create custom substitutions that behave the same as the built-in substitutions. [ts_customSubs.txt](https://github.com/9yz/bridge-scripts/blob/main/ts_customSubs.txt), [ts_folderAssignments.txt](https://github.com/9yz/bridge-scripts/blob/main/substitutions/ts_folderAssignments.txt), and [ts_hotCodes.txt](https://github.com/9yz/bridge-scripts/blob/main/substitutions/ts_hotCodes.txt) are provided as a framework to build upon when creating substitutions. Custom substitutions are used in the same way as built-in ones.
+TextSubstitutions allows users to create custom substitutions that behave the same as the built-in substitutions. [ts_customSubs.txt](https://github.com/9yz/bridge-scripts/blob/main/ts_customSubs.txt), [ts_folderAssignments.txt](https://github.com/9yz/bridge-scripts/blob/main/substitutions/ts_folderAssignments.txt), [ts_hotCodes.txt](https://github.com/9yz/bridge-scripts/blob/main/substitutions/ts_hotCodes.txt), and [ts_usefulSubstitutions.txt](https://github.com/9yz/bridge-scripts/blob/main/substitutions/ts_usefulSubstitutions.txt) are provided as a framework to build upon when creating substitutions. Custom substitutions are used in the same way as built-in ones.
 
 There is no limit to the number of custom substitution files, but they must follow these criteria:
 - Start with `ts_`
@@ -18,8 +18,22 @@ If a substitution has multiple replacements, the first one will be used unless a
 // this would return "replacement #2"
 ```
 
+Custom substitution definitions can be multi-line to make complex substitutions easier to read. If the last character of a substitution definition is a backslash (`\`), the newline will be ignored and the substitution will continue to be read from the next line.
+* Leading tabs on the following line will be ignored.
+* If the following line is commented out or only contains tabs, it will be ignored and the next line will be used.
+For example:
+```
+favoritefruits	I love: \
+apples, \
+	ban\
+		anas, \
+	// I hate oranges
+and mangoes!
+```
+Will result in `[[favoritefruits]]` being replaced with `I love: apples, bananas, and mangoes!`
+
 ### Additional notes:
-- Custom substitutions are reloaded when Bridge is opened or when the "Reload Custom Substitutions" button in the preferences is pressed.
+- Custom substitutions are reloaded when Bridge is opened, when the "Reload Custom Substitutions" button in the preferences is pressed, or when changes are detected to an already-loaded substitution file.
 - Any blank lines or lines beginning with `//` (no leading whitespace) will be ignored.
 - Custom substitutions are case-sensitive (builtin substitutions are not).
 - Custom substitution files are not checked for correctness when loaded - incorrect formatting may lead to errors when running the script.
