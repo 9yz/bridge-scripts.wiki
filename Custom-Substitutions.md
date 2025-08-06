@@ -18,7 +18,7 @@ If a substitution has multiple replacements, the first one will be used unless a
 // this would return "replacement #2"
 ```
 
-Custom substitution rules can be multi-line to make complex substitutions easier to read. If the last character of a substitution rules is a backslash (`\`), the newline will be ignored and the substitution will continue to be read from the next line.
+Custom substitution rules can be multi-line to make complex substitutions easier to read. If the last character of a substitution rule is a backslash (`\`), the newline will be ignored and the substitution will continue to be read from the next line.
 * Leading tabs on the following line will be ignored.
 * If the following line is commented out or only contains tabs, it will be ignored and the next line will be used.
 For example:
