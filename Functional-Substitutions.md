@@ -65,12 +65,55 @@ Returns the last `int` characters of `string`.
 
 Returns the characters between the `int1` and `int2` indices of `string`.
 
+## fLength, fLen
+`fLength;string`
+
+Returns the number of characters in `string`.
+
+## fGetIndexOf, fIndexOf, fIndex
+`fGetIndexOf;string1,string2[,int]`
+
+Returns the index of the `int`-th occurrence of `string2` in `string1`. Returns -1 if not found. `int` defaults to 1 if not specified.
+
+## fGetLastIndexOf, fLastIndexOf, flastIndex
+`fGetLastIndexOf;string1,string2[,int]`
+
+Returns the index of the `int`-th occurrence of `string2` in `string1`, counting from the end. Returns -1 if not found. `int` defaults to 1 if not specified.
+
+## fFindReplace, fReplace
+`fFindReplace;string1;string2;string3`
+
+Replaces all instances of `string2` in `string1` with `string3`. `String3` defaults to `""` (empty string) if not specified.
+
+## fToUpperCase, fToUpper
+`fToUpperCase;string`
+
+Returns `string` with all characters in upper case.
+
+## fToLowerCase, fToLower
+`fToLowerCase;string`
+
+Returns `string` with all characters in lower case.
+
+## fToTitleCase, fToTitle
+`fToTitleCase;string`
+
+Returns `string`, capitalized following these steps:
+1. Make the whole string lowercase
+2. Capitalize the first letter of all words that are not `a`, `an`, `and`, or `the`
+3. Capitalize the first letter of the first and last words
+
 # Logical Operations
 
 ## fEquals, fEq, f=
 `fEquals;val1;val2[;...;valN]`
 
 Returns `1` if all arguments are equal, `0` otherwise.
+
+## fAnyEquals, fAnyEq
+`fAnyEquals;val1;val2[;...;valN]`
+
+Returns `1` if `val1` is equal to any `val(N>1)`, `0` otherwise.
 
 ## fNotEquals, fNeq, f!=
 `fEquals;val1;val2[;...;valN]`
