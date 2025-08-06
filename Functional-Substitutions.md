@@ -71,12 +71,12 @@ Returns the characters between the `int1` and `int2` indices of `string`.
 Returns the number of characters in `string`.
 
 ## fGetIndexOf, fIndexOf, fIndex
-`fGetIndexOf;string1,string2[,int]`
+`fGetIndexOf;string1;string2[;int]`
 
 Returns the index of the `int`-th occurrence of `string2` in `string1`. Returns -1 if not found. `int` defaults to 1 if not specified.
 
 ## fGetLastIndexOf, fLastIndexOf, flastIndex
-`fGetLastIndexOf;string1,string2[,int]`
+`fGetLastIndexOf;string1;string2[;int]`
 
 Returns the index of the `int`-th occurrence of `string2` in `string1`, counting from the end. Returns -1 if not found. `int` defaults to 1 if not specified.
 
