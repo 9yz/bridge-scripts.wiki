@@ -2,47 +2,17 @@ Welcome to the bridge-scripts wiki! This is the documentation for the scripts in
 
 # Text Substitutions
 
-Text Substitutions work in the file name and all free-text metadata fields in Bridge's Metadata IPTC Core panel. In the script preferences, you can select which fields will be analyzed - the more fields that are analyzed, the longer the script takes to process.
-- **Core**:
-  - City
-  - State/Province/Region
-  - Country
-  - Country Code
-  - Location
-  - Title
-  - Headline
-  - Description
-  - Alt Text
-  - Extended Description
-  - Keywords
-- **Contact**:
-  - Creator
-  - Creator: Job Title
-  - Creator: Address
-  - Creator: City
-  - Creator: State/Province
-  - Creator: Country
-  - Creator: Postal Code/Zip
-  - Creator: Phone #
-  - Creator: Email
-  - Creator: Website
-  - Credit
-  - Source
-  - Description Writer
-  - Rights Usage Terms
-- **Misc**:
-  - IPTC Subject Code
-  - IPTC Scene Code
-  - Intellectual Genre
-  - Job Identifier
-  - Instructions
-
 ### Usage
 1. Edit one of the above properties of any file to include a [code](https://github.com/9yz/bridge-scripts/wiki/Built%E2%80%90In-Substitutions).
 2. Run Text Substitutions from the right-click (context) or Tools menu.
 
+#### Substitutions available:
+- [List of Built-in Substitutions](https://github.com/9yz/bridge-scripts/wiki/Built%E2%80%90In-Substitutions)
+- [List of Functional Substitutions](https://github.com/9yz/bridge-scripts/wiki/Functional-Substitutions)
+- [Creating Custom Substitutions](https://github.com/9yz/bridge-scripts/wiki/Custom-Substitutions)
+
 ### Notes
-- Built-in & functional substitutions are case-insensitive, while custom substitutions are case-sensitive.
+- [Built-in](https://github.com/9yz/bridge-scripts/wiki/Built%E2%80%90In-Substitutions) & [Functional substitutions](https://github.com/9yz/bridge-scripts/wiki/Functional-Substitutions) are case-insensitive, while [custom substitutions](https://github.com/9yz/bridge-scripts/wiki/Custom-Substitutions) are case-sensitive.
 - Substitutions are recursively analyzed - you can have multiple nested substitutions and they will be parsed from the "inside"-out. This allows you to combine them in unique ways, such as by passing the result of a metadata-accessing builtin substitution into a custom substitution.
 - All substitutions are stored in a manner that allows very fast lookup of them - there is no runtime performance penalty for having 10 or 10,000 custom substitutions.
 - A progress bar will appear when you are running the script with over 20 files selected.
@@ -63,13 +33,41 @@ This script has several preferences that can be accessed in the "Text Substituti
 - **Separate Substitutions in Keywords**: When set, substitutions used in the Keywords field containing commas will be split into multiple keywords. For example, if the substitution `[[foods]]` is set to be substituted with `apples,crackers` and this setting is enabled, 2 tags will be created - one each for `apples` and `crackers`. Otherwise, only one tag will be created.
 - **Reload Custom Substitutions**: A button that allows users to purge the list of custom substitutions in memory and reload them from disk. Also contains information on the number of custom substitution files and rules that are loaded.
 - **Max Substitutions**: To prevent Bridge from crashing when an infinitely-recursive substitution is accidentally created, the script will automatically stop running after this many (default 500) substitutions have been encountered in a single metadata field. Users who are using many substitutions or heavily recursive substitutions may encounter this error and can raise this number to mitigate it. Too high a number may lead to bridge crashing when this script would otherwise error.
-- **Fields to Analyze** Only these fields will be checked for custom substitutions when the program is run. Reducing the number of fields analyzed will improve performance. Only fields in IPTC Core (not IPTC Extension) are analyzed. The categories listed above, and file names are available for selection.
+- **Fields to Analyze** Only these fields will be checked for custom substitutions when the program is run. Reducing the number of fields analyzed will improve performance. Only fields in IPTC Core (not IPTC Extension) are analyzed. The categories listed above, and file names are available for selection. The more fields that are analyzed, the longer the script takes to process. Fields available:
+  - **Core**:
+    - City
+    - State/Province/Region
+    - Country
+    - Country Code
+    - Location
+    - Title
+    - Headline
+    - Description
+    - Alt Text
+    - Extended Description
+    - Keywords
+  - **Contact**:
+    - Creator
+    - Creator: Job Title
+    - Creator: Address
+    - Creator: City
+    - Creator: State/Province
+    - Creator: Country
+    - Creator: Postal Code/Zip
+    - Creator: Phone #
+    - Creator: Email
+    - Creator: Website
+    - Credit
+    - Source
+    - Description Writer
+    - Rights Usage Terms
+  - **Misc**:
+    - IPTC Subject Code
+    - IPTC Scene Code
+    - Intellectual Genre
+    - Job Identifier
+    - Instructions
 
-
-### Reference material:
-- [List of Built-in Substitutions](https://github.com/9yz/bridge-scripts/wiki/Built%E2%80%90In-Substitutions)
-- [List of Functional Substitutions](https://github.com/9yz/bridge-scripts/wiki/Functional-Substitutions)
-- [Creating Custom Substitutions](https://github.com/9yz/bridge-scripts/wiki/Custom-Substitutions)
 
 # Copy Metadata
 A simple interface for copying selected metadata fields between files. These fields can be copied:
