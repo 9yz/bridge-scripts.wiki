@@ -87,6 +87,20 @@ A simple interface for copying selected metadata fields between files. These fie
 
 This script does *not* use the system clipboard. The contents of the internal clipboard are reset between each copy operation.
 
+# Lock Tagger
+Allows for the selection, unlocking, and tagging of locked files from a group of locked and unlocked files. When run on a selection, the script can do one of these things:
+- Select only the locked files
+- Unlock all locked files and tag them with one of these:
+  - 0-5 Stars
+  - "Reject" rating
+  - Any of the color labels (or no label)
+### Usage:
+1. Select a group of files that contains locked (and unlocked) files.
+2. Run the script from Tools > Tag Locked Files...
+3. A dialog opens, allowing you to choose how to tag the files
+4. On subsequent usages, the dialog can be bypassed by holding Shift when selecting the Tools menu item - the last used setting from the dialog is used (persists between program restarts).
+
+
 # Scratch Pad
 Opens a simple, dockable text box for taking notes. Contents are not saved on program close.
 
